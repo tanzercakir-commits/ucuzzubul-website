@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Ucuzzubul Android 0.1.6 uygulamasının veri kullanımı, saklama ve silme işlemlerini açıklayan gizlilik politikası.">
+  <meta name="description" content="Ucuzzubul Android’de arama, favoriler ve isteğe bağlı bulut destekli fiyat kontrolü için veri kullanımı, saklama ve silme.">
   <meta name="robots" content="noindex, nofollow">
   <title>Ucuzzubul Gizlilik Politikası</title>
   <style>
@@ -11,7 +11,6 @@
     * { box-sizing: border-box; }
     body { margin: 0; font-size: 17px; line-height: 1.7; }
     main { max-width: 820px; margin: 0 auto; padding: 44px 30px 60px; }
-    .review-status { margin: 0 0 24px; color: #694800; font-size: .9rem; font-weight: 650; }
     article { background: #fff; border: 1px solid #dce4de; border-radius: 14px; padding: 40px; }
     .brand { margin: 0 0 8px; color: #23603e; font-size: .9rem; font-weight: 700; letter-spacing: .06em; }
     h1 { margin: 0 0 12px; color: #14271c; font-size: clamp(2rem, 6vw, 2.65rem); line-height: 1.16; letter-spacing: -.035em; }
@@ -37,9 +36,9 @@
       <header>
         <p class="brand">UCUZZUBUL</p>
         <h1 id="policy-title">Gizlilik politikası</h1>
-        <p class="meta">Kapsam: Ucuzzubul Android 0.1.6 (sürüm kodu 7)<br>Güncelleme: <time datetime="2026-11-08">8 Kasım 2026</time><br>Hizmet işletmecisi ve veri sorumlusu: Tanzer Çakır (bireysel)<br>İletişim: ucuzzubul@gmail.com</p>
+        <p class="meta">Son güncelleme <time datetime="2026-11-30">30 Kasım 2026</time><br>İsteğe bağlı bulut destekli fiyat kontrolü Android 0.1.17 sürümüyle sunulur.<br>Hizmet işletmecisi ve veri sorumlusu: Tanzer Çakır (bireysel)<br>İletişim: ucuzzubul@gmail.com</p>
       </header>
-        <p><a href="kullanim.html">Kullanım koşulları ve fiyat bilgileri</a></p>
+        <p><a href="https://privacy.ucuzzubul.com/kullanim.html">Kullanım koşulları ve fiyat bilgileri</a> · <a href="#cloud-title">Bulut destekli fiyat kontrolü</a></p>
         <p class="intro">Ucuzzubul, mağazalardaki ürünleri karşılaştırmanıza, ürünleri favorilere eklemenize ve fiyatlarını takip etmenize yardımcı olur. Uygulama hesap açmanızı istemez; uygulama içinde ödeme veya sipariş işlemez.</p>
       <section aria-labelledby="network-title">
         <h2 id="network-title">Arama, fiyat takibi ve ağ istekleri</h2>
@@ -65,9 +64,16 @@
       </section>
       <section aria-labelledby="notifications-title">
         <h2 id="notifications-title">Bildirimler ve silme</h2>
-        <p>İzin verirseniz hedef fiyat bildirimleri cihazınızda oluşturulur; ürün adı ve fiyat, cihaz ayarlarınıza bağlı olarak kilit ekranında da görünebilir. Normal arka plan kontrolü yaklaşık altı saat aralıkla planlanır; Android ve bağlantı koşulları bunu geciktirebilir. Migros Market, Migros Ekstra, İncehesap ve A101 fiyatları yalnız uygulama öndeyken elle yenilenir. Bu kaynaklarda doğrulanmış stok bilgisi bulunmadığından mevcut uygulama bu fiyatlarla hedef bildirimi oluşturmaz.</p>
+        <p>İzin verirseniz hedef fiyat bildirimleri cihazınızda oluşturulur. Ürün adı ve fiyat, cihaz ayarlarınıza bağlı olarak kilit ekranında da görünebilir. Kontrol aralığı yaklaşık altı saattir. Android’in çalışma koşulları ve bağlantı durumu kontrolü geciktirebilir. Migros Market, Migros Ekstra, İncehesap ve A101 için fiyat kontrolü uygulama ekrandayken yapılır. Bu kaynaklarda stok doğrulanamadığından hedef bildirimi gönderilmez.</p>
         <p>Uygulamayı kaldırmak veya Android ayarlarından uygulama verilerini temizlemek yerel kayıtları kaldırır. Daha önce dışa aktardığınız dosyalar ve üçüncü tarafların kendi sunucu kayıtları bundan etkilenmez. Uygulamanın özel verileri Android bulut yedeği ve cihazdan cihaza aktarım kurallarından dışlanır; Android ile iOS arasında hesap eşitlemesi yoktur.</p>
         <p>Mağaza ve görsel bağlantılarında HTTPS kullanılır. Yerel kayıtlar Android’in uygulamaya özel alanındadır; uygulama düzeyinde ek veritabanı şifrelemesi uygulanmaz.</p>
+      </section>
+      <section aria-labelledby="cloud-title">
+        <h2 id="cloud-title">İsteğe bağlı bulut destekli fiyat kontrolü</h2>
+        <p>Favoriler’deki <strong>Bulut destekli kontrol</strong> seçeneği başlangıçta kapalıdır. Yerel fiyat takibini tek başına kullanabilirsiniz. Bulut desteğini açtığınızda telefonunuz Google Firebase Cloud Messaging’den bu kuruluma özel bir mesaj adresi alır. Ucuzzubul, adresi, rastgele kurulum kimliğinin özetini ve kayıt durumunu Amazon Web Services’in Stockholm bölgesinde işler.</p>
+        <p>Sunucu, Android’e yaklaşık saatte bir sessiz mesajla fiyat kontrolü fırsatı verir. Kontrol zamanı geldiyse ve Android izin verirse fiyatı ilgili mağazadan telefonunuz alır. Hangi ürünü aradığınız veya izlediğiniz, mağaza, hedef fiyat ve fiyat geçmişi bu mesajlarda yer almaz. Google, mesajın doğru kuruluma ulaşması için kurulum kimliği ve teknik cihaz bilgileri işler. Bunlar Android sürümü, cihaz markası ve modeli, uygulamanın yükleme kaynağı ve kitaplık sürümlerini içerebilir. <a href="https://firebase.google.com/docs/android/play-data-disclosure">Firebase’in Android veri açıklaması</a>.</p>
+        <p>Favoriler’den bulut desteğini kapattığınız anda telefon yeni bulut tetiklerini işleme almayı durdurur. Sunucu kapatma isteğini aldığında mesaj adresini siler. Telefon çevrimdışıysa, bağlantı geri geldiğinde ve Android çalışmaya izin verdiğinde uygulama isteği yeniden dener. Sunucudan kapatma onayı alınamazsa Favoriler’de <strong>Yeniden dene</strong> seçeneğini kullanabilirsiniz. Uygulamayı kaldıracaksanız sunucu kaydının da kaldırılmasını sağlamak için önce bağlantınız açıkken bu seçeneği kapatıp kapatma işleminin tamamlanmasını bekleyebilirsiniz.</p>
+        <p>Etkin adresler son kayıt yenilemesinden itibaren en fazla 90 gün gönderim için kullanılır. Sunucu daha önce etkin olan kaydı kapattığında eski isteklerin kaydı yeniden açmasını önlemek için adres içermeyen bir kayıt saklar. Bu kayıt 90 gün sonra otomatik silinmeye uygun olur. AWS’nin fiziksel silme işlemi daha sonra tamamlanabilir. Gönderim ve hata sayılarının günlükleri yedi gün tutulur. Bulut desteğini kapatmak Google’daki Firebase kurulum kimliği için ayrı bir silme isteği oluşturmaz. <a href="https://firebase.google.com/support/privacy">Firebase’in veri saklama koşulları</a>.</p>
       </section>
       <section class="contact" aria-labelledby="contact-title">
         <h2 id="contact-title">Reklam, analiz ve destek</h2>
